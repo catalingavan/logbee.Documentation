@@ -11,7 +11,7 @@ Features
 - **Cross-platform hosting** - Deploy on Windows, Linux, Azure, or as a containerized application
 - **High performance & scalable** - Optimized for speed and large-scale log processing
 - **Easy configuration** - Customize the application behavior through a simple JSON configuration file
-- **Built on .NET8**
+- **Built on .NET 10**
 
 :doc:`Integrations </integrations/index>`
 ----------------------------------------------------------

@@ -12,6 +12,9 @@ Release date: 11-12-2026
 
 https://github.com/catalingavan/logbee-app/releases/tag/logbee.Frontend-v3.0.0
 
+| Configuration changes compared to the previous release (2.2.1):
+| https://github.com/catalingavan/logbee-app/compare/logbee.Frontend-v2.2.1...logbee.Frontend-v3.0.0
+
 Docker image: catalingavan/logbee.frontend:3.0.0
 
 This release is compatible with :ref:`logbee.Backend-v3.0.0 <on-premises/logbee-backend/change-log:logbee.Backend 3.0.0>` or newer versions.
@@ -29,7 +32,7 @@ This release is compatible with :ref:`logbee.Backend-v3.0.0 <on-premises/logbee-
 
 - Updated third-party dependencies.
 
-There are no configuration or database changes in this release.
+There are no breaking configuration or database changes in this release.
 
 logbee.Frontend 2.2.0
 --------------------------

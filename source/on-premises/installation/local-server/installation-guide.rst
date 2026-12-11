@@ -18,7 +18,7 @@ Artifacts can be downloaded from `https://github.com/catalingavan/logbee-app <ht
 Services
 ~~~~~~~~~~~~~~~~~~~~~
 
-- IIS Web server with `ASP.NET Core Runtime 8 <https://dotnet.microsoft.com/en-us/download/dotnet/8.0>`_ installed
+- IIS Web server with `ASP.NET Core Runtime 10 <https://dotnet.microsoft.com/en-us/download/dotnet/10.0>`_ installed
 
 - `MongoDB Community Server <https://www.mongodb.com/try/download/community>`_ (version >= 6.0.x)
 
@@ -33,7 +33,7 @@ For instructions installing MongoDB server, please check the `official tutorial 
 IIS web applications
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-1) On the machine hosting the IIS server, install `ASP.NET Core Runtime 8 <https://dotnet.microsoft.com/en-us/download/dotnet/8.0>`_.
+1) On the machine hosting the IIS server, install `ASP.NET Core Runtime 10 <https://dotnet.microsoft.com/en-us/download/dotnet/10.0>`_.
 
 2) Create two IIS applications:
 
@@ -174,7 +174,7 @@ Quick checklist
    | **Important:**
    | Create an empty ``logs`` folder if one does not already exist.
 
-4) If no logs are generated (including no IIS logs), double check that you have `ASP.NET Core Runtime 8 <https://dotnet.microsoft.com/en-us/download/dotnet/8.0>`_ installed.
+4) If no logs are generated (including no IIS logs), double check that you have `ASP.NET Core Runtime 10 <https://dotnet.microsoft.com/en-us/download/dotnet/10.0>`_ installed.
 
 Need help?
 -------------------------------------------------------

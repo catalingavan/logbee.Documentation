@@ -18,7 +18,7 @@ Ideal for organizations with existing on-premises infrastructure.
 
 **Requirements:**
 
-- IIS Web Server with `ASP.NET Core Runtime 8 <https://dotnet.microsoft.com/en-us/download/dotnet/8.0>`_ installed
+- IIS Web Server with `ASP.NET Core Runtime 10 <https://dotnet.microsoft.com/en-us/download/dotnet/10.0>`_ installed
 - `MongoDB Community Server <https://www.mongodb.com/try/download/community>`_ (version >= 8.0)
 
 For detailed installation instructions, see :doc:`Local server installation guide </on-premises/installation/local-server/index>`.
