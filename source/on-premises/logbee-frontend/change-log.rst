@@ -5,6 +5,32 @@ Change log
    :local:
    :depth: 1
 
+logbee.Frontend 3.0.0
+--------------------------
+
+Release date: 11-12-2026
+
+https://github.com/catalingavan/logbee-app/releases/tag/logbee.Frontend-v3.0.0
+
+Docker image: catalingavan/logbee.frontend:3.0.0
+
+This release is compatible with :ref:`logbee.Backend-v3.0.0 <on-premises/logbee-backend/change-log:logbee.Backend 3.0.0>` or newer versions.
+
+|
+
+**Breaking changes:**
+
+- | Upgraded the application to .NET 10.0
+  | If you are hosting Logbee on IIS, make sure `ASP.NET Core Runtime 10 <https://dotnet.microsoft.com/en-us/download/dotnet/10.0>`_ is installed before updating. Docker installations are not affected.
+
+**Improvements:**
+
+- Improved the instructions in the "Manage application groups" window, making it easier to understand how to assign applications to groups.
+
+- Updated third-party dependencies.
+
+There are no configuration or database changes in this release.
+
 logbee.Frontend 2.2.0
 --------------------------
 

@@ -5,6 +5,33 @@ Change log
    :local:
    :depth: 1
 
+logbee.Backend 3.0.0
+--------------------------
+
+Release date: 11-12-2026
+
+https://github.com/catalingavan/logbee-app/releases/tag/logbee.Backend-v3.0.0
+
+Docker image: catalingavan/logbee.backend:3.0.0
+
+This release is compatible with :ref:`logbee.Frontend-v3.0.0 <on-premises/logbee-frontend/change-log:logbee.Frontend 3.0.0>` or newer versions.
+
+|
+
+**Breaking changes:**
+
+- | Upgraded the application to .NET 10.0
+  | If you are hosting Logbee on IIS, make sure `ASP.NET Core Runtime 10 <https://dotnet.microsoft.com/en-us/download/dotnet/10.0>`_ is installed before updating. Docker installations are not affected.
+
+**Improvements:**
+
+- | Updated the JavaScript engine used for Alerts and Interceptors.
+  | Existing scripts work as before, but some error messages have a slightly different wording (for example, syntax errors).
+
+- Updated third-party dependencies.
+
+There are no configuration changes in this release.
+
 logbee.Backend 2.2.0
 --------------------------
 
